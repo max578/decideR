@@ -2,6 +2,8 @@
 
 ## decideR (development version)
 
+- Attaching the package prints a message: this is a development release,
+  all exports are experimental, and it is not on CRAN.
 - The package has a logo.
 - README carries status badges and lists related packages.
 - CI runs lintr (report-only) and test coverage.
@@ -151,11 +153,11 @@ Fixes from the 2026-08-25 ORCHESTRA fitness audit.
   registered in the package’s own method table but never reached by
   [`print()`](https://rdrr.io/r/base/print.html)’s ordinary S3 dispatch
   once
-  [`S7::methods_register()`](https://rconsortium.github.io/S7/reference/methods_register.html)
+  [`S7::methods_register()`](https://rconsortium.github.io/S7/reference/S7_on_load.html)
   had run (D-03) – the package’s headline loss primitive printed as a
   raw closure dump. `.onLoad()` now explicitly re-registers the method
   after
-  [`S7::methods_register()`](https://rconsortium.github.io/S7/reference/methods_register.html).
+  [`S7::methods_register()`](https://rconsortium.github.io/S7/reference/S7_on_load.html).
 - [`decide()`](https://max578.github.io/decideR/reference/decide.md)
   (and every reference decision routed through the shared core) now
   abstains with a new `degenerate_utility` reason instead of failing
