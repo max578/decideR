@@ -68,7 +68,7 @@ pak::pak("max578/decideR")
 
 The two reference decisions, from two domains, both route through the one engine.
 
-```{r}
+```{r, message = FALSE}
 library(decideR)
 
 # A crop decision: choose the nitrogen rate of greatest expected profit, given

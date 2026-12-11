@@ -22,7 +22,7 @@ knitr::opts_chunk$set(
 set.seed(1L)
 ```
 
-```{r library}
+```{r library, message = FALSE}
 library(decideR)
 ```
 
